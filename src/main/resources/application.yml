@@ -1,0 +1,11 @@
+# Spring Security SAML 2.0 核心配置
+# 服务器 HTTPS 配置（必须正确，否则端口无法启动）
+server:
+  port: 8443
+  ssl:
+    key-store: classpath:keystore.p12
+    key-store-password: password
+    key-store-type: PKCS12  # 类型改为 PKCS12
+    key-alias: saml-sp
+    key-password: password
+
